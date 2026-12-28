@@ -1,0 +1,19 @@
+{
+  "ano": 2026,
+  "cabecalho": ["Nome", "Apelido", "Telefone", "País", "Tour", "Data do Tour", "Guia", "Plataforma", "Bilhetes", "Contacto feito"],
+  "linhas": [
+    ["Ana", "Exemplo", "+351 900 000 001", "Brasil", "Belém", "12/06/2026", "Guia A", "Direto", "2A", "Sim"]
+  ],
+  "listas": [
+    { "id": "l1", "name": "12/06 - Sexta" },
+    { "id": "l2", "name": "13/06 - Sábado" },
+    { "id": "l3", "name": "Modelos" }
+  ],
+  "cartoes": [
+    { "idList": "l1", "name": "Ana Exemplo", "desc": "País: Brasil\nTelefone: +351 900 000 001\nTour: Belém" },
+    { "idList": "l1", "name": "John Sample", "desc": "**País:** EUA\n**Telefone:** +351 900 000 002\n**Tour:** Belém\n**Guia:** Guia A\n**Plataforma:** Plataforma X\n**Bilhetes:** 2A 1C" },
+    { "idList": "l2", "name": "Marie Modèle", "desc": "- Pais: França\n- Telefone: +351 900 000 003\n- Tour: Sintra\n- Guia: Guia B\n- Bilhetes: 2A" },
+    { "idList": "l2", "name": "Sem Telefone", "desc": "Tour: Alfama" },
+    { "idList": "l3", "name": "Modelo de cartão", "desc": "País:\nTelefone:\nTour:" }
+  ]
+}
